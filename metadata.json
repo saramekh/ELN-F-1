@@ -1,0 +1,6 @@
+{
+  "name": "ELNF-1 Studio",
+  "description": "Résumé complet, séries de TD corrigées, examens résolus et simulateurs interactifs pour l'Électronique Fondamentale 1 (USTHB, Licence Télécom L2).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
